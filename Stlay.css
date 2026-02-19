@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+    margin: 0;
+    
+}
+
+h1 {
+    text-align: left;
+    background-color: gray;
+    border-width: 80px;
+    border-style: solid;
+    border-color: black;
+    border-left: 20px;
+    border-right: 80px;
+    border-radius: 0px;
+    margin: 00px;
+}
+
+h2 {
+    text-strong: left;
+    
+}
